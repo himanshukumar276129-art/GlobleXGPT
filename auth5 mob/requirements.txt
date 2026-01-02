@@ -1,0 +1,10 @@
+flask
+flask-cors
+python-dotenv
+google-generativeai
+supabase
+requests
+runwayml
+google-api-python-client
+gunicorn
+# pyautogui and opencv are removed for Vercel compatibility (hardware/GUI features only work locally)
